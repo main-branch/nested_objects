@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.19](https://github.com/main-branch/nested_objects/compare/v0.1.18...v0.1.19) (2026-12-12)
+
+
+### Other Changes
+
+* Add .gitattributes to check out files with LF line endings ([9d0dd39](https://github.com/main-branch/nested_objects/commit/9d0dd3971e407a4b3895ebc4c0539e983844819c))
+* Require main_branch_shared_rubocop_config 0.1.4 or later ([17c0ec5](https://github.com/main-branch/nested_objects/commit/17c0ec5dcf84df93f343d1e6ecd8f0c498998ff1))
+
 ## [0.1.18](https://github.com/main-branch/nested_objects/compare/v0.1.17...v0.1.18) (2026-04-24)
 
 
